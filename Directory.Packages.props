@@ -1,0 +1,12 @@
+<Project>
+
+  <PropertyGroup>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Contoso Platform SDK. -->
+    <PackageVersion Include="Contoso.Platform.Sdk" Version="1.4.2" />
+  </ItemGroup>
+
+</Project>
