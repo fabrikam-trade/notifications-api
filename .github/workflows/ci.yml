@@ -1,0 +1,15 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validation build
+        # No SDK on workstations since the bedrock split — this build is the compiler.
+        run: docker build -f src/Fabrikam.Notifications.Api/Dockerfile -t fabrikam-notifications-api:ci .
