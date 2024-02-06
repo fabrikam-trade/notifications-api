@@ -5,7 +5,8 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <!-- Contoso Platform SDK. -->
+    <!-- Contoso Platform SDK. Contoso retired the 1.x line and its hosted
+         feed; the frozen artifact lives in packages/. Do not bump. -->
     <PackageVersion Include="Contoso.Platform.Sdk" Version="1.4.2" />
   </ItemGroup>
 
